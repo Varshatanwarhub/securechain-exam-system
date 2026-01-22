@@ -1,0 +1,8 @@
+{
+  "name": "SecureChain Exam System",
+  "description": "A professional examination management system featuring role-based access, strict proctoring with camera/mic monitoring, and blockchain-based data integrity verification.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
